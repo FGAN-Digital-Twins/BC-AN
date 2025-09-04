@@ -4,5 +4,5 @@ RUN mkdir /app
 COPY ./ctr_rest_api.py /app
 COPY ./Mod_Ctr.py /app
 COPY ./ctr.json /app
-WORKDIR /app
+WORKDIR /appc
 CMD ["gunicorn", "-b",  "0.0.0.0:5000", "ctr_rest_api:app"]

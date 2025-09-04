@@ -16,7 +16,8 @@ def receive_controller():
     rx = request.json #Get the json for the controller sent by the marketplace
     exp_list = [exp_id_list[0], exp_id_list[1]] #The list of experiments to be run
     data = {'controller': rx, 'experiments': exp_list, 'param':[]} # Send to the DT the controller 
-    #and the list of experiments 
+    #and the list of experiments
+    # forward to DT
     results = requests.post('http://172.16.239.31:6002/controller', json = data)
     # With the DT results send the exp_rep back to the marketplace with the id of the ctr and the expriment 
     results = results.json()

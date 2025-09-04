@@ -4,10 +4,7 @@ RUN python3 -m venv $VIRTUAL_ENV
 ENV PATH="$VIRTUAL_ENV/bin:$PATH"
 
 # Install dependencies:
-RUN pip install flask \ 
-    pip install gunicorn \ 
-    python-math \
-    requests_html
+RUN pip install flask gunicorn requests_html deap matplotlib
 
 RUN mkdir /app
 COPY ./Cur_Ctr.py /app/Cur_Ctr.py

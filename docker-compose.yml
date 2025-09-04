@@ -4,6 +4,7 @@ version: "3.9"
 
 services:
   evol-ctr-py:
+    platform: linux/amd64
     build: ./app/Evol_Ctr/
     container_name: evol-ctr-py
     depends_on:
@@ -19,6 +20,7 @@ services:
       - PYTHONUNBUFFERED=1
 
   evol-ctr-ipfs:
+    platform: linux/amd64
     build: ./config/ipfs/
     container_name: evol-ctr-ipfs
     ports:
@@ -33,6 +35,7 @@ services:
         ipv4_address: 172.16.239.12
 
   evol-ctr-mkp:
+    platform: linux/amd64
     build: ./app/marketplace/
     container_name: evol-ctr-mkp
     depends_on:
@@ -49,6 +52,7 @@ services:
 
 
   exp-mg-py:
+    platform: linux/amd64
     build: ./app/Exp_Mg/
     container_name: exp-mg-py
     depends_on:
@@ -64,6 +68,7 @@ services:
       - PYTHONUNBUFFERED=1
   
   exp-mg-ipfs:
+    platform: linux/amd64
     build: ./config/ipfs/
     container_name: exp-mg-ipfs
     ports:
@@ -79,6 +84,7 @@ services:
     
 
   exp-mg-mkp:
+    platform: linux/amd64
     build: ./app/marketplace/
     container_name: exp-mg-mkp
     depends_on:
@@ -94,6 +100,7 @@ services:
         ipv4_address: 172.16.239.23
 
   dt-py:
+    platform: linux/amd64
     build: ./app/DT/
     container_name: dt-py
     depends_on:
@@ -107,6 +114,7 @@ services:
       - PYTHONUNBUFFERED=1
   
   dt-ipfs:
+    platform: linux/amd64
     build: ./config/ipfs/
     container_name: dt-ipfs
     ports:
@@ -131,6 +139,7 @@ services:
   #       ipv4_address: 172.16.239.33
 
   cur-ctr-py:
+    platform: linux/amd64
     build: ./app/Cur_Ctr/
     container_name: cur-ctr-py
     depends_on:
@@ -146,6 +155,7 @@ services:
       - PYTHONUNBUFFERED=1
   
   cur-ctr-ipfs:
+    platform: linux/amd64
     build: ./config/ipfs/
     container_name: cur-ctr-ipfs
     ports:
@@ -160,6 +170,7 @@ services:
         ipv4_address: 172.16.239.42
 
   cur-ctr-mkp:
+    platform: linux/amd64
     build: ./app/marketplace/
     container_name: cur-ctr-mkp
     depends_on:

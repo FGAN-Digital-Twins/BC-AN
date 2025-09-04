@@ -28,6 +28,7 @@ def receive_exp_rep():
         print('Added Max_Avg')
 
     if(results['value'] < 20):
+        # post to cur-mkp
         ptr_ctr = {"type": "ptr_ctr", "id": rx["id"], "exp": "value"}
         json_string = json.dumps(ptr_ctr)
         data = {'file' : json_string}
